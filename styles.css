@@ -1,0 +1,39 @@
+:root {
+  --cell-size: 7rem;
+}
+
+.board {
+  border-radius: 0.75rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.cell {
+  height: var(--cell-size);
+  font-size: calc(var(--cell-size) * 0.5);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 0.5rem;
+  user-select: none;
+}
+
+.cell:disabled {
+  opacity: 1;
+}
+
+.cell.win {
+  background-color: #d1e7dd !important;
+  border-color: #badbcc !important;
+}
+
+@media (max-width: 576px) {
+  :root { --cell-size: 5rem; }
+}
+
