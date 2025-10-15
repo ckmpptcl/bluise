@@ -14,6 +14,18 @@
           </nuxt-link>
         </li>
 
+        <li>
+          <nuxt-link to="/dashboard" class="block font-medium px-4 py-1 md:p-2 lg:px-4">
+            Dashboard
+          </nuxt-link>
+        </li>
+
+        <li>
+          <nuxt-link to="/submit" class="block font-medium px-4 py-1 md:p-2 lg:px-4">
+            Submit
+          </nuxt-link>
+        </li>
+
         <li
           v-for="(page, index) in pages"
           :key="index"
