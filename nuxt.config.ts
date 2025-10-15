@@ -71,6 +71,14 @@ const nuxtConfig: Configuration = {
    */
   plugins: [],
 
+  publicRuntimeConfig: {
+    googleMapsApiKey: process.env.GOOGLE_MAPS_API_KEY,
+    sheets: {
+      readUrl: process.env.SHEETS_READ_URL || '/.netlify/functions/sheets-read',
+      appendUrl: process.env.SHEETS_APPEND_URL || '/.netlify/functions/sheets-append',
+    },
+  },
+
   /*
    ** Nuxt.js modules
    */
